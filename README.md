@@ -66,12 +66,7 @@ word_counter/
 
 ## Learning Purpose
 
-This project was built to practice:
-
-* Python loops and conditions
-* String manipulation
-* Lists and counting logic
-* Basic problem-solving
+This project was built as part of my Python learning practice to strengthen my understanding of loops, string manipulation, and basic data handling.
 
 ---
 
